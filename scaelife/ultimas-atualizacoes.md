@@ -14,7 +14,24 @@ Estamos sempre trabalhando para melhorar sua experiência!&#x20;
 
 Confira as últimas atualizações:
 
-### <mark style="color:orange;">Novo módulo: Relatórios</mark>
+### <mark style="color:orange;">SNCR (Sistema Nacional de Controle de Receituários)</mark>
+
+A partir desta semana, a prescrição de medicamentos passa a contar com integração ao SNCR (Sistema Nacional de Controle de Receituários), da Anvisa, permitindo gerar receitas de diferentes tipos diretamente pelo sistema.
+
+Com essa melhoria, o processo de prescrição fica mais organizado, prático e integrado à rotina da instituição.
+
+### **Confira o que mudou:**
+
+* Medicamentos organizados por tipo de receita;
+* Identificação do tipo de receita em cada medicamento;
+* Emissão de receitas simples, de controle especial e sujeitas à retenção, com opção de impressão no modelo Anvisa ou assinatura digital;
+* Demais tipos de receita disponíveis exclusivamente em formato digital.
+
+### **Atenção, médicos!**
+
+Antes de assinar as receitas, será necessário solicitar a numeração dos receituários junto à Vigilância Sanitária. Para facilitar esse processo, disponibilizaremos um material exclusivo com o passo a passo após a atualização:
+
+{% embed url="https://www.youtube.com/watch?v=NhODE4G_UCA" %}
 
 
 
