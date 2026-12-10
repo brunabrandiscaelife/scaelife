@@ -44,7 +44,7 @@ Os clientes têm duas opções para gerenciar a saída dos medicamentos:
 
 {% hint style="success" %}
 Veja como configurar as saídas dos medicamentos do estoque: \
-[preferencias-de-sistema.md](../../../configuracoes/preferencias-de-sistema.md "mention")
+[Broken link](/broken/pages/7gDAfm6WCLaHYAHA1e4G "mention")
 {% endhint %}
 
 ***

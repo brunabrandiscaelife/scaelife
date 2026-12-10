@@ -67,7 +67,7 @@ Uma exceção de escala pode ser uma folga, falta justificada, férias e/ou dema
 No Sistema, existe uma configuração disponível na tela **Configurações >** **Preferências do Sistema** que permite bloquear o acesso dos colaboradores fora do horário de expediente. Essa funcionalidade utiliza as informações das escalas de trabalho cadastradas para determinar os horários de acesso permitidos, garantindo que os colaboradores só consigam acessar o sistema durante o período correspondente à sua jornada de trabalho.
 
 {% hint style="success" %}
-Veja como configurar o bloqueio de acesso: [preferencias-de-sistema.md](../configuracoes/preferencias-de-sistema.md "mention")
+Veja como configurar o bloqueio de acesso: [Broken link](/broken/pages/7gDAfm6WCLaHYAHA1e4G "mention")
 {% endhint %}
 
 ***

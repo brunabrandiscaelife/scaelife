@@ -29,18 +29,6 @@
   * [Agenda](residentes/cronograma-de-execucao/agenda.md)
 * [Cronograma de montagem](residentes/cronograma-de-montagem.md)
 
-## FINANCEIRO&#x20;
-
-* [Dashboard  ](financeiro/dashboard.md)
-* [Lançamento de despesas](financeiro/lancamento-de-despesas.md)
-* [Lançamento de receita](financeiro/lancamento-de-receita.md)
-* [Contas e transferências](financeiro/contas-e-transferencias.md)
-* [Fechamento do caixa](financeiro/fechamento-do-caixa.md)
-* [Fluxo de caixo](financeiro/fluxo-de-caixo.md)
-* [Conciliação bancária](financeiro/conciliacao-bancaria.md)
-* [Plano de contas / centros de custos e receitas](financeiro/plano-de-contas-centros-de-custos-e-receitas.md)
-* [Gestão de contratos e orçamento](financeiro/gestao-de-contratos-e-orcamento.md)
-
 ## ESTOQUE
 
 * [Estoque de medicamentos](estoque/estoque-de-medicamentos.md)
@@ -54,7 +42,6 @@
 ## CONFIGURAÇÕES
 
 * [Serviços e Produtos](configuracoes/servicos-e-produtos.md)
-* [Preferências de sistema](configuracoes/preferencias-de-sistema.md)
 
 ## APP Scaelife
 
@@ -64,4 +51,3 @@
 ## ASSINATURA DIGITAL
 
 * [Certificado Digital](assinatura-digital/certificado-digital.md)
-* [Receitas de Medicamentos](assinatura-digital/receitas-de-medicamentos.md)

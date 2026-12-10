@@ -23,7 +23,7 @@ description: >-
 {% endhint %}
 
 {% hint style="warning" %}
-**Aviso!** O sistema permite habilitar o registro de anotações retroativas, possibilitando que os funcionários insiram data e hora no momento da anotação. Veja abaixo como ativar essa configuração: [preferencias-de-sistema.md](../../configuracoes/preferencias-de-sistema.md "mention")
+**Aviso!** O sistema permite habilitar o registro de anotações retroativas, possibilitando que os funcionários insiram data e hora no momento da anotação. Veja abaixo como ativar essa configuração: [Broken link](/broken/pages/7gDAfm6WCLaHYAHA1e4G "mention")
 {% endhint %}
 
 ***

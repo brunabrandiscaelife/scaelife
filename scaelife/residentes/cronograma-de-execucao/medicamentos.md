@@ -9,7 +9,7 @@ A **prescrição de medicamentos** possui um fluxo diferenciado em comparação 
 * <mark style="color:orange;">**Cronograma de Montagem:**</mark> Indicado para quem realiza a separação antecipada dos medicamentos. Nesse caso, os itens só aparecerão no Cronograma de Execução após a montagem.
 
 {% hint style="success" %}
-Veja como configurar as saídas dos medicamentos do estoque: [preferencias-de-sistema.md](../../configuracoes/preferencias-de-sistema.md "mention")
+Veja como configurar as saídas dos medicamentos do estoque: [Broken link](/broken/pages/7gDAfm6WCLaHYAHA1e4G "mention")
 {% endhint %}
 
 {% hint style="warning" %}

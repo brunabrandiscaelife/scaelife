@@ -7,49 +7,158 @@ description: >-
 
 # Semiologia
 
-## <mark style="color:$warning;">Responder um formulário para o residente</mark>
+<details>
 
-1. Entre no módulo **Residentes** e selecione o residente desejado.
-2. No menu do prontuário, clique na aba **"Semiologia"**.
-3. Clique em **"Responder Novo Formulário"**.
-4. **Selecione o formulário** (personalizado ou recomendado) que deseja preencher.
-5. No passo 1, **responda o formulário** de acordo com as informações necessárias.
-6. No passo 2, **adicione diagnósticos ou resultados** da avaliação.
-7. Clique em **"Cadastrar"** para salvar as informações.
+<summary><mark style="color:$warning;">Responder novo formulário de semiologia</mark></summary>
+
+{% stepper %}
+{% step %}
+### **Entre no módulo Residentes e selecione o residente desejado.**
+
+
+{% endstep %}
+
+{% step %}
+### **No menu do prontuário, clique na aba "Semiologia".**
+
+
+{% endstep %}
+
+{% step %}
+### **Clique em "Responder Novo Formulário".**
+
+
+{% endstep %}
+
+{% step %}
+### **Selecione o formulário (personalizado ou recomendado) que deseja preencher.**
+
+
+{% endstep %}
+
+{% step %}
+### **No passo 1, responda o formulário de acordo com as informações necessárias.**
+
+
+{% endstep %}
+
+{% step %}
+### **No passo 2, adicione diagnósticos ou resultados da avaliação.**
+
+
+{% endstep %}
+
+{% step %}
+### **Clique em "Cadastrar" para salvar as informações.**
 
 {% hint style="warning" %}
 **Aviso!** Já existem diagnósticos e resultados pré-cadastrados no sistema, mas você pode **adicionar novos**. Basta digitar o diagnóstico ou resultado e clicar em **"Adicionar"**.
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/GIF - Cadastro de Residentes (2) (1).gif" alt=""><figcaption><p>Responder um formulário de semiologia.</p></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
-#### 🖨️ **Como imprimir o relatório de semiologia:**
+</details>
 
-1. Cada formulário respondido pode ser impresso individualmente clicando nos **três pontinhos** ao lado do formulário desejado.
-2.  Para imprimir um relatório **agrupado** (quando mais de um usuário responde o mesmo formulário):
+<details>
 
-    * Utilize o filtro para selecionar o período desejado.
-    * Clique no ícone da **impressora** no canto superior da tela.
+<summary><mark style="color:$warning;">Criar formulários de semiologia personalizados</mark></summary>
+
+{% stepper %}
+{% step %}
+### **Acesse o módulo Acompanhamento.**
+
+
+{% endstep %}
+
+{% step %}
+### **Clique em "Formulário de Semiologia".**
+
+
+{% endstep %}
+
+{% step %}
+### **Clique em "+ Novo" para criar um novo formulário personalizado**
+{% endstep %}
+
+{% step %}
+### **Dê um nome ao formulário e insira uma descrição.**
+{% endstep %}
+
+{% step %}
+###
+
+
+{% endstep %}
+{% endstepper %}
+
+</details>
+
+<details>
+
+<summary><mark style="color:$warning;">Criar formulários de semiologia personalizados</mark></summary>
+
+{% stepper %}
+{% step %}
+### **Entre no módulo Residentes e selecione o residente desejado.**
+
+
+{% endstep %}
+
+{% step %}
+### **No menu do prontuário, clique na aba "Semiologia".**
+
+
+{% endstep %}
+
+{% step %}
+### **Clique em "Responder Novo Formulário".**
+
+
+{% endstep %}
+
+{% step %}
+### **Selecione o formulário (personalizado ou recomendado) que deseja preencher.**
+
+
+{% endstep %}
+
+{% step %}
+### **No passo 1, responda o formulário de acordo com as informações necessárias.**
+
+
+{% endstep %}
+
+{% step %}
+### **No passo 2, adicione diagnósticos ou resultados da avaliação.**
+
+
+{% endstep %}
+
+{% step %}
+### **Clique em "Cadastrar" para salvar as informações.**
+
+{% hint style="warning" %}
+**Aviso!** Já existem diagnósticos e resultados pré-cadastrados no sistema, mas você pode **adicionar novos**. Basta digitar o diagnóstico ou resultado e clicar em **"Adicionar"**.
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/GIF - Cadastro de Residentes (2) (1).gif" alt=""><figcaption><p>Responder um formulário de semiologia.</p></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+</details>
 
 
 
-    <figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption><p>Imprimir o relatório de semiologia.</p></figcaption></figure>
-
-***
-
-## <mark style="color:orange;">Criar formulários de semiologia personalizados</mark>
-
-1. Acesse o módulo <mark style="color:orange;">**Acompanhamento**</mark>.
-2. Clique em **"Formulário de Semiologia"**.
-3. Clique em **"+ Novo"** para criar um novo formulário personalizado.
-4. Dê um nome ao formulário e insira uma **descrição**.
-5. Clique em **"Criar"** para iniciar a criação do formulário.
-6. Organize o formulário em **"Categorias" (páginas)** e em **"Grupos de perguntas"**.
-7. **Adicione as perguntas** e defina o **tipo de resposta** (por exemplo, múltipla escolha, texto, etc.).
-8. Se for uma escala, adicione a **pontuação.**
-9. Conclua o cadastro do formulário e clique em **"Voltar para listagem"**.
-10. Para que o formulário apareça na lista de formulários do prontuário do residente, **clique no ícone de olho** ao lado do formulário para **publicá-lo**.
-11. Se precisar **editar um formulário publicado**, clique em **"Replicar"** (ícone azul) para fazer as modificações.
+1.
+2. Clique em **"Criar"** para iniciar a criação do formulário.
+3. Organize o formulário em **"Categorias" (páginas)** e em **"Grupos de perguntas"**.
+4. **Adicione as perguntas** e defina o **tipo de resposta** (por exemplo, múltipla escolha, texto, etc.).
+5. Se for uma escala, adicione a **pontuação.**
+6. Conclua o cadastro do formulário e clique em **"Voltar para listagem"**.
+7. Para que o formulário apareça na lista de formulários do prontuário do residente, **clique no ícone de olho** ao lado do formulário para **publicá-lo**.
+8. Se precisar **editar um formulário publicado**, clique em **"Replicar"** (ícone azul) para fazer as modificações.
 
 {% hint style="warning" %}
 **Aviso!** Os formulários recomendados também podem ser **personalizados**. Para isso, **clique no ícone azul "Replicar"** ao lado do formulário desejado. Isso cria uma cópia do formulário, que pode ser editada e personalizada conforme necessário.

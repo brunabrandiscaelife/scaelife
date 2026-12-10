@@ -527,7 +527,7 @@ Essa funcionalidade está disponível exclusivamente para clientes que possuem a
 Se ainda não utiliza a assinatura digital e deseja conhecer as condições para contratar, nossa equipe comercial está à disposição para ajudar!
 
 {% hint style="info" %}
-[Acesse aqui o passo a passo de como emitir as receitas.](assinatura-digital/receitas-de-medicamentos.md)
+[Acesse aqui o passo a passo de como emitir as receitas.](/broken/pages/M3BCsF0GOnPw7zA03cuD)
 {% endhint %}
 
 Qualquer dúvida, é só nos chamar.\
